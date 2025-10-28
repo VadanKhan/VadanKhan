@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @VadanKhan
-- 👀 I’m interested in building a career in Applied Physics (Condensed Matter / Atomic Physics, Nuclear Physics, Photon Science) and Engineering
-- 🌱 I’m currently learning: Python, C++, Matlab, C, 
+- 👀 I’m interested in building a career in Applied Physics (Nuclear Physics, Photon Science, Semiconductor / Solid State) and Engineering
+- 🌱 I’m currently learning: Python, C++/C, SQL, Matlab, Labview
 - 📫 How to reach me: https://www.linkedin.com/in/vadankhan/
 
 <!---
